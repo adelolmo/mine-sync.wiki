@@ -1,4 +1,4 @@
 Welcome to the Mine Sync wiki!
 
-[Presentation](aaa)
+* [Presentation](https://github.com/adelolmo/mine-sync/wiki/Presentation)
 
